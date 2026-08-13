@@ -1,6 +1,8 @@
 from PIL import Image, ImageDraw, ImageFilter
 import random, math
 
+import utils.transport
+import utils.session
 random.seed(42)
 
 W, H = 900, 640
